@@ -58,6 +58,8 @@ The user needs to be identified/logged in by the server. Then you can just run a
 ]
 ```
 
+**Note:** In case the Request return status code 204 (No content), you can slow down the polling to once per hour. This status code means that there is no app, that can generate notifications.
+
 ### Specification
 
 Optional elements are still set in the array, the value is just empty:
